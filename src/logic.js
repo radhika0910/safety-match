@@ -27,8 +27,10 @@ export function allMatches(packId, a, b) {
 
 /**
  * What the couple actually sees. When there are two or more matches, at least
- * one stays in the box, and players are never told whether anything was held
- * back. So a missing topic doesn't prove that a partner said No.
+ * one stays in the box, and players aren't told that it was held back. This
+ * makes a missing topic harder to read, but it can't hide everything: someone
+ * who says yes to all topics and sees few or none can guess the rest.
+ * See "Guessing a No" in docs/SECURITY.md.
  */
 export function pickShown(matches, random = Math.random) {
   const count = matches.length < 2 ? matches.length : Math.min(MAX_SHOWN, matches.length - 1);

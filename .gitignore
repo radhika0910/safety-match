@@ -1,25 +1,54 @@
 # Dependencies
 node_modules/
 
-# Build output
+# Build output & caches
 dist/
+.cache/
+.npm
 
-# Runtime & logs
+# Test & coverage output
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+
+# Runtime, PIDs & logs
 pid
 *.pid
+*.seed
+*.pid.lock
+logs/
 *.log
 npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-# Environment variables
+# Environment variables & local keys
 .env
 .env.*
+!.env.example
+*.pem
+*.key
 
-# macOS
+# Local agent / tool settings (keep shared .claude/skills/ tracked)
+.claude/settings.local.json
+.claude/*.local.*
+.gemini/
+
+# macOS & Windows
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
 
-# Editors
+# Editors & temp files
 .vscode/
 .idea/
+*.iml
 *.swp
 *.swo
 *~
+*.tmp

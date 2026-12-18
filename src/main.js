@@ -315,7 +315,7 @@ function finish(result) {
       !none && el('ul', { class: 'found' }, names.map((n) => el('li', {}, n))),
       el('div', { class: 'row' }, button('Save the label', () => saveLabel(result.label, status)), el('a', { class: 'btn btn-line', href: '#/shelf' }, 'See your shelf')),
       status,
-      el('p', { class: 'small' }, 'Something may still be in the box. We never say, so nobody can work out a No.'),
+      !none && el('p', { class: 'small' }, "Something may still be in the box. If a topic didn't come up, don't hold it against them."),
       result.pack !== friday && el('a', { class: 'next', href: '#/play/friday' }, el('strong', {}, `Next: ${PACKS[friday].name}`), el('span', {}, 'Five quick ones. New every Friday.')),
       wipe)));
   say(`Your label is ${label.lines.join(' ')}`);
