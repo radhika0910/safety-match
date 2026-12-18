@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Safety Match</title>
+  <meta name="description" content="A private quiz for two. Only the things you both said yes to catch fire.">
+  <meta name="theme-color" content="#f291b2">
+  <meta name="rating" content="adult">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e0331f'/%3E%3Cpath d='M16 27C7 25 6 16 11 9c1 4 2 4 3 2 1-4 1-6 4-9 0 6 8 9 7 17-1 5-5 8-9 8z' fill='%23f7ab1b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#/play">Skip to the quiz</a>
+
+  <main id="home">
+    <section class="im-wrapper is-plain" data-beat="0" aria-label="How it works">
+      <div class="im-stage">
+        <canvas class="im-canvas" aria-hidden="true"></canvas>
+        <div class="im-plain-art" aria-hidden="true"></div>
+        <header class="im-bar">
+          <span class="brand">Safety Match</span>
+          <nav><a href="#/shelf">Your shelf</a><a class="im-bar-cta" href="#/play">Play</a></nav>
+        </header>
+        <div class="im-beat" data-i="0">
+          <h1>What are you two secretly into?</h1>
+          <p>Answer fifteen questions alone. Only the things you <em>both</em> said yes to catch fire.</p>
+          <a class="btn btn-ink" href="#/play">Open the box</a>
+        </div>
+        <div class="im-beat" data-i="1">
+          <h2>Two minutes, no witnesses</h2>
+          <p>No, Curious or Love it. That's all you have to admit, and only to yourself.</p>
+        </div>
+        <div class="im-beat im-low" data-i="2">
+          <h2>Yours. Theirs.</h2>
+          <p>They answer too, from wherever they are.</p>
+        </div>
+        <div class="im-beat im-low" data-i="3">
+          <h2>It's a match.</h2>
+          <p>You both said yes, so it lights.</p>
+        </div>
+        <div class="im-beat" data-i="4">
+          <h2>The rest stays in the box</h2>
+          <p>If only one of you said yes, nothing happens. Nobody is told.</p>
+          <a class="btn btn-ink" href="#/play">Find your matches</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="labels" aria-labelledby="labels-h">
+      <div class="labels-head">
+        <h2 id="labels-h">Every couple gets a label</h2>
+        <p>Your matches decide which one. Show it off if you like. It never says what you matched on.</p>
+      </div>
+      <ul class="labels-row" id="labels-row" tabindex="0" aria-label="The labels"></ul>
+    </section>
+
+    <section class="friday" aria-labelledby="friday-h">
+      <div class="friday-art" id="friday-art"></div>
+      <div class="friday-copy">
+        <h2 id="friday-h">A new box every Friday</h2>
+        <p id="friday-intro"></p>
+        <ol id="friday-list"></ol>
+        <a class="btn btn-paper" id="friday-cta" href="#/play/friday">Open this week's box</a>
+      </div>
+    </section>
+
+    <section class="private" aria-labelledby="private-h">
+      <h2 id="private-h">What we do with your secrets</h2>
+      <dl>
+        <div><dt>We don't ask who you are</dt><dd>There's nothing to sign up for, and nothing follows you around afterwards.</dd></div>
+        <div><dt>We delete your answers</dt><dd>They go the moment you both finish. Your matches go within a day, or whenever you press delete.</dd></div>
+        <div><dt>We protect a No</dt><dd>A match may stay in the box, and we never say so. A missing topic proves nothing.</dd></div>
+        <div><dt>We expect you to be kind</dt><dd>A match is a conversation, not a promise. Either of you can change your mind, any time.</dd></div>
+      </dl>
+    </section>
+
+    <footer class="foot">
+      <p class="foot-big">Strike gently.</p>
+      <p>For adults aged 21 and over. Keep away from children, parents and shared laptops.</p>
+    </footer>
+  </main>
+
+  <main id="game" hidden></main>
+  <div id="say" class="sr" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

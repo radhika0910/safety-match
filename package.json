@@ -1,0 +1,17 @@
+{
+  "name": "safety-match",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && node server.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource-variable/anek-latin": "^5.3.1",
+    "@fontsource/shrikhand": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.180.0"
+  }
+}
