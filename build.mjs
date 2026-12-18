@@ -1,4 +1,5 @@
 import { build } from 'esbuild';
+import { existsSync } from 'node:fs';
 import { cp, mkdir, rm } from 'node:fs/promises';
 
 await rm('dist', { recursive: true, force: true });
@@ -10,5 +11,7 @@ await build({
   loader: { '.woff2': 'dataurl' }, logLevel: 'warning',
 });
 await cp('index.html', 'dist/index.html');
-await cp('public', 'dist', { recursive: true });
+if (existsSync('public')) {
+  await cp('public', 'dist', { recursive: true });
+}
 console.log('Built into dist/');
